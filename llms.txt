@@ -1,0 +1,17 @@
+# Web Whiz Infosys
+
+> Social media marketing and creative agency in Surat, Gujarat, India. Founded 2021. Instagram reels, content creation, creative direction, websites, mobile apps, software, SEO and performance marketing.
+
+## Pages
+- [Home](https://webwhizinfosys.com/): overview, services, numbers, process, clients
+- [Work](https://webwhizinfosys.com/work.html): websites, mobile apps, photography, social results, campaign dashboards
+- [Reels](https://webwhizinfosys.com/reels.html): 50 Instagram reels across 14 industries
+- [Services](https://webwhizinfosys.com/services.html): website, app, software, digital and performance marketing, social media management, support, SEO
+- [About](https://webwhizinfosys.com/about.html): story, approach, team
+- [Contact](https://webwhizinfosys.com/contact.html): address, phone, email, enquiry form
+
+## Contact
+- Email: webwhizinfosys@gmail.com
+- Phone: +91 88496 29224
+- Instagram: https://www.instagram.com/webwhizinfosys
+- Address: Rajshree City Centre, F-47, Navsari Bazaar, Surat, Gujarat 395002, India.
